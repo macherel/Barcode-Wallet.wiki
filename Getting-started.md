@@ -1,7 +1,33 @@
 ## Create a token
-Go to https://data-manager.qrcode.macherel.fr/ and click on the "+" button beside the token field
+Go to https://data-manager.qrcode.macherel.fr/ and click on the "+" button beside the token field.
+
+[[img/createtoken.png]]
+[[img/tokencreated.png]]
+
+The newly created token should be copied in a secure place for future use.
 
 ## Configure your codes
 
+Create a new code by scanning existing one.
+
+[[img/createcode.png]]
+[[img/fillform.png]]
+[[img/scancode.png]]
+
+Then put a name and close the form.
+
+[[img/completeform.png]]
+[[img/resume.png]]
+
 ## Configure Barcode Wallet
 
+Copy your token in the app settings (using Garmin Connect on your phone)
+
+[[img/configtoken.png]]
+[[img/config.png]]
+
+Your chodes should be synchronized when the app is starting (it can take a few seconds).
+
+If it fails to synchronize your codes, you can enable the "debug" mode to force synchronization and have a message if an error occurs.
+
+[[img/configdebug.png]]
