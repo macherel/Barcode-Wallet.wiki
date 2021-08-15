@@ -1,3 +1,5 @@
+# Configure the app
+
 ## Create a token
 Go to https://data-manager.qrcode.macherel.fr/ and click on the "+" button beside the token field.
 
@@ -31,3 +33,7 @@ Your chodes should be synchronized when the app is starting (it can take a few s
 If it fails to synchronize your codes, you can enable the "debug" mode to force synchronization and have a message if an error occurs.
 
 [[img/configdebug.png]]
+
+# Main issues
+
+Please see [FAQ](FAQ)
