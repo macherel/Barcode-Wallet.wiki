@@ -15,3 +15,13 @@ Please enable the debug mode in the app settings to force synchronization and ha
 This means that your phone is not connected to your phone using Bluetooth.
 
 Bluetooth connection is required to synchronize your codes from the [data manager](https://data-manager.qrcode.macherel.fr/) to you watch. You also need your phone to be connected to the internet.
+
+# I can't scan an existing barcode when I create a new code
+
+I know there's an issue when scanning some barcode.
+
+Please complete the form manually instead of scanning you barcode.
+
+The value is usually written under the barcode. 
+
+To know the type, please use an external scanner (like [Barcode Scanner](https://play.google.com/store/apps/details?id=com.manateeworks.barcodescanners) on android)
