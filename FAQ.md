@@ -18,9 +18,9 @@ Bluetooth connection is required to synchronize your codes from the [data manage
 
 # I can't scan an existing barcode when I create a new code
 
-I know there's an issue when scanning some barcode.
+This is a known issue while scanning some barcodes.
 
-Please complete the form manually instead of scanning you barcode.
+Please complete the form manually instead of scanning your barcode.
 
 The value is usually written under the barcode. 
 
