@@ -16,6 +16,8 @@ This means that your phone is not connected to your phone using Bluetooth.
 
 Bluetooth connection is required to synchronize your codes from the [data manager](https://data-manager.qrcode.macherel.fr/) to you watch. You also need your phone to be connected to the internet.
 
+Please see the [[main errors]] if you have another error code.
+
 # I can't scan an existing barcode when I create a new code
 
 This is a known issue while scanning some barcodes.
