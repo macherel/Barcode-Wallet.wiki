@@ -31,6 +31,9 @@ To know the type, please use an external scanner (like [Barcode Scanner](https:/
 # The app display a "IQ!" image
 
 Unfortunately this is caused by an unexpected error that few users have.
+
 It seems that the only way to solve the issue is to remove the app and then reinstall it.
+
 I suspect that this error occurs after making some changes in the app settings (I don't really know why). So please don't make any changes in the app settings (except setting the token). Then please make sure your watch is connected to your phone and the internet connection is working correctly on your phone.
+
 Then when the app is starting, you have to wait a few seconds and the your watch should vibrate (this means the synchronization has completed). Once the synchronization is completed, you should be able to select a code.
