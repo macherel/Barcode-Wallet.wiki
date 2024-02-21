@@ -28,6 +28,10 @@ The value is usually written under the barcode.
 
 To know the type, please use an external scanner (like [Barcode Scanner](https://play.google.com/store/apps/details?id=com.manateeworks.barcodescanners) on android)
 
+# The format of my barcode does not appear in the list. What can I do ?
+
+The list of the supported format is too long to put them all in the list but you can have a look to the following page : https://github.com/metafloor/bwip-js/wiki/BWIPP-Barcode-Types and copy the corresponding "BWIPP Encoder" value to the format field in the app.
+
 # The app display a "IQ!" image
 
 Unfortunately this is caused by an unexpected error that few users have.
