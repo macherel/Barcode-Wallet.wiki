@@ -21,6 +21,8 @@ Then put a name and close the form.
 [[img/completeform.png]]
 [[img/resume.png]]
 
+NOTE : If you cannot scan you code, you can manually configure it by copying the value and selecting the proper type. If you don't see the barcode type in the list, please have a look to the supported formats (https://github.com/metafloor/bwip-js/wiki/BWIPP-Barcode-Types) and copy the corresponding "BWIPP Encoder" to the field.
+
 ## Configure Barcode Wallet
 
 Copy your token in the app settings (using Garmin Connect on your phone)
